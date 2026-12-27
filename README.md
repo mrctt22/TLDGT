@@ -34,6 +34,11 @@ published in [TLDGML](https://github.com/mrctt22/TLDGML).
 
 *The Traffic settings page in the main menu.*
 
+![The end of the traffic](docs/screenshots/20261227190329_1.jpg)
+
+*The end of the traffic.*
+
+
 ## Repository contents
 
 | File | Purpose |
