@@ -13,6 +13,13 @@ vehicle.
 > game executable, game project, assets, extracted files, screenshots, or
 > prebuilt packs. The base game is required to use the mod.
 
+## Download and loader
+
+Prebuilt packages are published on the
+[Releases](https://github.com/mrctt22/TLDGT/releases) page: the compiled
+`tld_traffic.pck` and a ready-to-install zip. The separate mod loader is
+published in [TLDGML](https://github.com/mrctt22/TLDGML).
+
 ## Repository contents
 
 | File | Purpose |
@@ -24,8 +31,10 @@ vehicle.
 
 The mod expects to be loaded from `res://mods/tld_traffic/` inside a mounted
 PCK. It requires a compatible mod manager that reads `mod.json`, mounts the
-PCK and loads the entry script; the loader itself is not part of this
-repository.
+PCK and loads the entry script; the loader is published separately in
+[TLDGML](https://github.com/mrctt22/TLDGML), not in this repository. Prebuilt
+packages can be downloaded from
+[Releases](https://github.com/mrctt22/TLDGT/releases).
 
 ## Features
 
@@ -65,10 +74,11 @@ resulting `tld_traffic.pck` and `mod.json` are installed together:
       tld_traffic.pck
 ```
 
-The game must already have a compatible mod manager configured (for example
-an `override.cfg` with an `[autoload_prepend]` entry that loads the manager).
-A mod manager, PCK builder, game files and game assets are not included in
-this repository.
+The game must already have a compatible mod manager configured (the
+[TLDGML loader](https://github.com/mrctt22/TLDGML) or an equivalent one, for
+example an `override.cfg` with an `[autoload_prepend]` entry that loads the
+manager). A mod manager, PCK builder, game files and game assets are not
+included in this repository.
 
 The manifest is pinned to game version `2026/12/25` and Godot `4.8`. A future
 game update may require changes to the internal road/vehicle calls.
