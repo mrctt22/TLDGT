@@ -9,9 +9,9 @@ player: when the player is on foot, nearby cars can be stopped, opened and
 entered; once occupied, a traffic car becomes an ordinary, saveable player
 vehicle.
 
-> This repository contains only the mod source code. It does not contain the
-> game executable, game project, assets, extracted files, screenshots, or
-> prebuilt packs. The base game is required to use the mod.
+> This repository contains the mod source code and documentation, including
+> screenshots. It does not contain the game executable, game project, extracted
+> assets or prebuilt packs. The base game is required to use the mod.
 
 ## Download and loader
 
@@ -20,6 +20,20 @@ Prebuilt packages are published on the
 `tld_traffic.pck` and a ready-to-install zip. The separate mod loader is
 published in [TLDGML](https://github.com/mrctt22/TLDGML).
 
+## Screenshots
+
+![Traffic cars on the main road](docs/screenshots/traffic_road_pair.jpg)
+
+*Traffic cars sharing the main road.*
+
+![Traffic cars approaching along the main road](docs/screenshots/traffic_road_single.jpg)
+
+*Traffic approaching along a curve.*
+
+![The Traffic settings page in the main menu](docs/screenshots/traffic_menu.png)
+
+*The Traffic settings page in the main menu.*
+
 ## Repository contents
 
 | File | Purpose |
@@ -27,6 +41,7 @@ published in [TLDGML](https://github.com/mrctt22/TLDGML).
 | `mod.json` | Mod manifest |
 | `main.gd` | Entry point; creates the traffic manager and registers the Traffic settings page |
 | `traffic_manager.gd` | Road following, spawning and recycling, vehicle control, collisions, player interaction and handoff |
+| `docs/screenshots/` | Documentation screenshots of the mod in game |
 | `README.md` | This file |
 
 The mod expects to be loaded from `res://mods/tld_traffic/` inside a mounted
