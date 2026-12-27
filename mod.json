@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "api_version": 1,
+  "id": "tld_traffic",
+  "name": "TLD Traffic",
+  "version": "0.3.0",
+  "description": "Configurable road traffic on the main road, using the game's real car scenes in both directions. Traffic cars can stop for the player on foot and be taken and driven; the stop behaviour has a menu toggle and recycled cars are random.",
+  "game_version": "2026/12/25",
+  "engine": "4.8",
+  "enabled": true,
+  "pck": "tld_traffic.pck",
+  "entry": "res://mods/tld_traffic/main.gd"
+}
