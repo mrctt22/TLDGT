@@ -1,4 +1,4 @@
-# TLD Traffic
+# The Long Drive Godot Traffic Mod
 
 Unofficial traffic mod for **The Long Drive** (Godot build, engine 4.8.0,
 project version `2026/12/25`).
